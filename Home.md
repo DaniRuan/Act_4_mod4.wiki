@@ -9,6 +9,8 @@ Después de llenar los espacios, el usuario podrá dar "click" en el botón anal
 
 **Explicación:** 
 
+Primero se descargaron las librerías de pip y Pyqt5 para crear y probar la actividad.
+
 Se realizó el entorno gráfico en QTdisigner, en el cual se creó una ventana para el interface y se guardó con terminación .ui, para posteriormente convertirlo en archivo.py e importarlo en el código de programación.
 
 En el programa se hizo la conexión entre el código de programa y el de diseño; primero se usó la función "self" y  "clicked.connect" y de esta manera, cuando se apretara el botón, manda a llamar a las funciones Create_file y analyze. 
