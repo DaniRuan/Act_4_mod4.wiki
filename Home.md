@@ -1,19 +1,23 @@
-Actividad 4 módulo 4
+**Actividad 4 módulo 4**
 
-Daniel Ruán Aguilar   A01731921
+**Daniel Ruán Aguilar   A01731921**
 
 
 En este reporte se describe la actividad 4 que consiste en desarrollar una aplicación que permita interactuar con objetos gráficos, el usuario llena los  espacios, con el nombre del archivo que se va a crear, el texto que se va a escribir en el archivo y el número de veces que se van a escribir el texto indicado en el archivo.
 
 Después de llenar los espacios, el usuario podrá dar "click" en el botón analizar y el programa entregará como resultado el número de vocales y consonantes que contiene el archivo creado.
 
-Explicación: 
+**Explicación:** 
 
-se realizó el entorno gráfico en QTdisign, en el cual se creó una ventana para el interface y se guardo con terminación .ui, para posteriormente convertirlo en archivo.py e importarlo en el código de programación.
+Se realizó el entorno gráfico en QTdisigner, en el cual se creó una ventana para el interface y se guardó con terminación .ui, para posteriormente convertirlo en archivo.py e importarlo en el código de programación.
 
-En el programa se hizo la conexión entre el código de programa y el de diseño, esto se logró con la función "self" y con "clicked.connect" y así, cuando se apretara el botón, mandara a llamar a las funciones Create_file y analyze. Con Create_file se crea un archivo.txt en el mismo lugar donde se encuentra el programa y se imprime el mensaje que el usuario ingresa la cantidad de veces que lo requiera con la función open y write. Para la función analyze primero se abre el archivo con open pero esta vez se lee con el caracter "r". Luego se crean dos listas con las letras vocales y consonantes que se contarán, al momento de leer cada letra en el archivo, con una condición se declara si pertenece a la lista de vocales o de consonantes y se incrementa el contador respectivamente, para finalmente mostrarlas al usuario con la función self y set_text.
+En el programa se hizo la conexión entre el código de programa y el de diseño; primero se usó la función "self" y  "clicked.connect" y de esta manera, cuando se apretara el botón, manda a llamar a las funciones Create_file y analyze. 
 
-Código de programación:
+Con Create_file se crea un archivo.txt en el mismo lugar donde se encuentra el programa y se imprime el mensaje que el usuario ingresa la cantidad de veces que lo requiera con la función "open" y "write". Para el salto de línea entre cada mensaje, se concatenó el mensaje con el saltó de línea en Python, es decir, "\n".
+
+Para la función analyze primero se abre el archivo nuevamente con "open" pero esta vez se lee con el caracter "r". Luego se crean dos listas con las letras vocales y consonantes que se contarán, al momento de leer cada letra en el archivo, con una condición se declara si pertenece a la lista de vocales o de consonantes y se incrementa un contador respectivamente, para finalmente mostrarlas al usuario con la función "self" y "set_text", las cuales de igual manera están vinculadas al código de diseño.
+
+**Código de programación:**
 
 ```Py 
 from act_4 import *
@@ -63,9 +67,9 @@ if __name__ == "__main__":
 
 ```
 
-Código de diseño:
+**Código de diseño:**
 
-En este código se convierte todos los parámetros del entorno gráfico a lenguaje python, tanto los pixeles de la pantalla como las dimensiones de cada componente de la ventana, es decir el botón y los cuadro de texto. Al igual que el código anterior se usa la condición if main==name para que se realicen las funciones creadas. Para que pudiera acoplarse a la raspberry se manipularon los parámetros y de esta manera mostrara toda la ventana sin inconvenientes.
+En este código se convierte todos los parámetros del entorno gráfico a lenguaje python, tanto los pixeles de la pantalla como las dimensiones de cada componente de la ventana, es decir el botón y los cuadro de texto. Al igual que el código anterior se usa la condición if main==name para que se realicen las funciones creadas. Para que pudiera acoplarse a la raspberry se manipularon los parámetros y de esta manera se mostrara toda la ventana sin inconvenientes.
 
 ```Py
 
@@ -143,9 +147,9 @@ if __name__ == "__main__":
     sys.exit(app.exec_())
 ```
 
-Resultados:
+**Resultados:**
 
-se probó en la Raspberry y al correr el programa aparece la ventana, cuando el usuario llena los espacios y da click en analizar, se crea el archivo.txt en la misma dirección y regresa la cantidad de vocales y consonantes.
+Se probó en la consola de la Raspberry y al correr el programa aparece la ventana, cuando el usuario llena los espacios y da click en analizar, se crea el archivo.txt en la misma dirección y regresa la cantidad de vocales y consonantes.
 
 ![2022-05-23-134144_1920x1080_scrot](https://user-images.githubusercontent.com/93226207/169830264-25725edb-c33b-495b-bfb0-4d76d6e2df06.png)
 
