@@ -157,4 +157,5 @@ Se probó en la consola de la Raspberry y al correr el programa aparece la venta
 
 ![2022-05-23-134211_1920x1080_scrot](https://user-images.githubusercontent.com/93226207/169830296-05e61316-0089-4565-a62f-89b1cf340b7c.png)
 
+Los códigos se anexan en este mismo repositorio.
 
